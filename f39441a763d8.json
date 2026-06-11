@@ -1,0 +1,300 @@
+{
+  "name": "pack1",
+  "game_version": null,
+  "created_by": "hinabread",
+  "mods": [
+    {
+      "name": "AlvaMod",
+      "version": "v0.2.4",
+      "source": null,
+      "hash": "27a03770237141c2cfd00a6711565d865def4444ec71520d2d975c9efff83299",
+      "files": [
+        "Alva Mod for public-beta-1057-0-2-4-1780830968\\AlvaMod\\AlvaMod.dll",
+        "Alva Mod for public-beta-1057-0-2-4-1780830968\\AlvaMod\\AlvaMod.json",
+        "Alva Mod for public-beta-1057-0-2-4-1780830968\\AlvaMod\\AlvaMod.pck"
+      ],
+      "folder_name": "AlvaMod",
+      "mod_id": "AlvaMod",
+      "enabled": true,
+      "bundle_url": "https://github.com/hinabread/sts2mm-profiles/releases/download/bundles/AlvaMod_v0.2.4_525e647d.zip",
+      "bundle_sha256": "525e647d209fdfbb4c146b3c6e68408d1235d1a4a7b4302c115c1406d0bf9ce5"
+    },
+    {
+      "name": "ArisMod2",
+      "version": "0.0.2",
+      "source": null,
+      "hash": "c95fbd1bc6e6c9f9c0ce8781dedc6de5088c0638bf47143b2b974d808a2f620d",
+      "files": [
+        "ArisMod2-0.0.2-beta-v0.107.0-975-0-0-2-1780650568\\ArisMod2\\ArisMod2.dll",
+        "ArisMod2-0.0.2-beta-v0.107.0-975-0-0-2-1780650568\\ArisMod2\\ArisMod2.json",
+        "ArisMod2-0.0.2-beta-v0.107.0-975-0-0-2-1780650568\\ArisMod2\\ArisMod2.pck"
+      ],
+      "folder_name": "ArisMod2",
+      "mod_id": "ArisMod2",
+      "enabled": true,
+      "bundle_url": "https://github.com/hinabread/sts2mm-profiles/releases/download/bundles/ArisMod2_v0.0.2_86548025.zip",
+      "bundle_sha256": "865480256db0d392db87d5b2f2c200d7de48f028a46c60073b54d4665dcae104"
+    },
+    {
+      "name": "BaseLib",
+      "version": "v3.2.0",
+      "source": null,
+      "hash": "cb6b2eccea2fab44ecebd6346fc6d6448537197bcda863b71ac040cb86484e8a",
+      "files": [
+        "BaseLib.3.2.0\\BaseLib.dll",
+        "BaseLib.3.2.0\\BaseLib.json",
+        "BaseLib.3.2.0\\BaseLib.pck",
+        "BaseLib.3.2.0\\BaseLib.props",
+        "BaseLib.3.2.0\\BaseLib.xml"
+      ],
+      "folder_name": "BaseLib.3.2.0",
+      "mod_id": "BaseLib",
+      "enabled": true,
+      "bundle_url": "https://github.com/hinabread/sts2mm-profiles/releases/download/bundles/BaseLib_v3.2.0_497f2f89.zip",
+      "bundle_sha256": "497f2f89a7bc32425c7e86958a775c4b33bda603aae49fe34e3137ea43832d19"
+    },
+    {
+      "name": "BetterSpire2 Lite",
+      "version": "v1.82.4",
+      "source": null,
+      "hash": "37767c878f0cf091a45e5ae832b44226fa781ed69d9cef36268ed2bb4cb46490",
+      "files": [
+        "BetterSpire2 - LITE-2-1-82-4-Lite-1780674803\\BetterSpire2Lite.dll",
+        "BetterSpire2 - LITE-2-1-82-4-Lite-1780674803\\BetterSpire2Lite.json",
+        "BetterSpire2 - LITE-2-1-82-4-Lite-1780674803\\BetterSpire2_localization\\deu.lang",
+        "BetterSpire2 - LITE-2-1-82-4-Lite-1780674803\\BetterSpire2_localization\\eng.lang",
+        "BetterSpire2 - LITE-2-1-82-4-Lite-1780674803\\BetterSpire2_localization\\esp.lang",
+        "BetterSpire2 - LITE-2-1-82-4-Lite-1780674803\\BetterSpire2_localization\\fra.lang",
+        "BetterSpire2 - LITE-2-1-82-4-Lite-1780674803\\BetterSpire2_localization\\ita.lang",
+        "BetterSpire2 - LITE-2-1-82-4-Lite-1780674803\\BetterSpire2_localization\\jpn.lang",
+        "BetterSpire2 - LITE-2-1-82-4-Lite-1780674803\\BetterSpire2_localization\\kor.lang",
+        "BetterSpire2 - LITE-2-1-82-4-Lite-1780674803\\BetterSpire2_localization\\pol.lang",
+        "BetterSpire2 - LITE-2-1-82-4-Lite-1780674803\\BetterSpire2_localization\\ptb.lang",
+        "BetterSpire2 - LITE-2-1-82-4-Lite-1780674803\\BetterSpire2_localization\\README.txt",
+        "BetterSpire2 - LITE-2-1-82-4-Lite-1780674803\\BetterSpire2_localization\\rus.lang",
+        "BetterSpire2 - LITE-2-1-82-4-Lite-1780674803\\BetterSpire2_localization\\spa.lang",
+        "BetterSpire2 - LITE-2-1-82-4-Lite-1780674803\\BetterSpire2_localization\\tha.lang",
+        "BetterSpire2 - LITE-2-1-82-4-Lite-1780674803\\BetterSpire2_localization\\tur.lang",
+        "BetterSpire2 - LITE-2-1-82-4-Lite-1780674803\\BetterSpire2_localization\\zhs.lang"
+      ],
+      "folder_name": "BetterSpire2 - LITE-2-1-82-4-Lite-1780674803",
+      "mod_id": "BetterSpire2Lite",
+      "enabled": true,
+      "bundle_url": "https://github.com/hinabread/sts2mm-profiles/releases/download/bundles/BetterSpire2_Lite_v1.82.4_1d899adc.zip",
+      "bundle_sha256": "1d899adc686c4192714faba23a2abb9bade9be4ec24508d7648a5ed966a48dd8"
+    },
+    {
+      "name": "Codex Endless Mode",
+      "version": "0.2.10",
+      "source": null,
+      "hash": "d61179025e56036700615d6ae8f6c56fcb3cdfe9c6c52592d2c71452ba3c5613",
+      "files": [
+        "v2.3 for v0.103.2(main) v0.106.1(beta)-537-2-3-1780166793\\codex.sts2.endlessmode.config",
+        "v2.3 for v0.103.2(main) v0.106.1(beta)-537-2-3-1780166793\\codex.sts2.endlessmode.dll",
+        "v2.3 for v0.103.2(main) v0.106.1(beta)-537-2-3-1780166793\\codex.sts2.endlessmode.json"
+      ],
+      "folder_name": "v2.3 for v0.103.2(main) v0.106.1(beta)-537-2-3-1780166793",
+      "mod_id": "codex.sts2.endlessmode",
+      "enabled": true,
+      "bundle_url": "https://github.com/hinabread/sts2mm-profiles/releases/download/bundles/Codex_Endless_Mode_v0.2.10_129246ba.zip",
+      "bundle_sha256": "129246ba3f5ef5d61b581fe71d3d5d1965caeb66088f7bc4a9f8f3c1aed04cd7"
+    },
+    {
+      "name": "Honglu",
+      "version": "0.2.0.beta",
+      "source": null,
+      "hash": "dc2e7639ce4c23e94d13b9172141b7ac47d8fa2010737feea04f34caf40d214b",
+      "files": [
+        "Honglu 0.2.0   Beta-673-0-2-0-beta-1780753048\\Honglu\\Honglu.dll",
+        "Honglu 0.2.0   Beta-673-0-2-0-beta-1780753048\\Honglu\\Honglu.json",
+        "Honglu 0.2.0   Beta-673-0-2-0-beta-1780753048\\Honglu\\Honglu.pck"
+      ],
+      "folder_name": "Honglu",
+      "mod_id": "Honglu",
+      "enabled": true,
+      "bundle_url": "https://github.com/hinabread/sts2mm-profiles/releases/download/bundles/Honglu_v0.2.0.beta_d0f9da17.zip",
+      "bundle_sha256": "d0f9da17d06af984294b6450b63a56deca40885c9374aae2ead1baa738290ecb"
+    },
+    {
+      "name": "Limbus Core",
+      "version": "v1.1.2",
+      "source": null,
+      "hash": "10af028f5792ab889151a9975317ade0e2733480c19170e6630efd6091f67cbf",
+      "files": [
+        "LimbusCore v1.1.2a (BETA v0.106)-624-1-1-2a-1779495643\\LimbusCore\\LimbusCore.dll",
+        "LimbusCore v1.1.2a (BETA v0.106)-624-1-1-2a-1779495643\\LimbusCore\\LimbusCore.json",
+        "LimbusCore v1.1.2a (BETA v0.106)-624-1-1-2a-1779495643\\LimbusCore\\LimbusCore.pck"
+      ],
+      "folder_name": "LimbusCore",
+      "mod_id": "LimbusCore",
+      "enabled": true,
+      "bundle_url": "https://github.com/hinabread/sts2mm-profiles/releases/download/bundles/Limbus_Core_v1.1.2_c52ef8cc.zip",
+      "bundle_sha256": "c52ef8cc0f418d66f376341bb67371aff20f8ef46fc531d88573cea770354ebd"
+    },
+    {
+      "name": "Monster Predictor Lite",
+      "version": "1.0.2",
+      "source": null,
+      "hash": "90876055ffce84383a6056827da86d856dad36d096c0da75c94628f3b43c5dad",
+      "files": [
+        "MonsterPredictorLite-924-1-0-2-1780765986\\MonsterPredictorLite.dll",
+        "MonsterPredictorLite-924-1-0-2-1780765986\\MonsterPredictorLite.json"
+      ],
+      "folder_name": "MonsterPredictorLite-924-1-0-2-1780765986",
+      "mod_id": "MonsterPredictorLite",
+      "enabled": true,
+      "bundle_url": "https://github.com/hinabread/sts2mm-profiles/releases/download/bundles/Monster_Predictor_Lite_v1.0.2_ef6c3966.zip",
+      "bundle_sha256": "ef6c396674151cf0d16be59c860bf8882f259ee3904e317df87867f1fbee58cf"
+    },
+    {
+      "name": "Multiplayer Agro",
+      "version": "v1.0.1",
+      "source": null,
+      "hash": "2435ee51647f2af41bea57afd42d0bdaf965fdf3639a0dc94d5f406875d98c51",
+      "files": [
+        "Multiplayer Agro-1076-2-1780676901\\MultiplayerAgro\\MultiplayerAgro.dll",
+        "Multiplayer Agro-1076-2-1780676901\\MultiplayerAgro\\MultiplayerAgro.json"
+      ],
+      "folder_name": "MultiplayerAgro",
+      "mod_id": "MultiplayerAgro",
+      "enabled": true,
+      "bundle_url": "https://github.com/hinabread/sts2mm-profiles/releases/download/bundles/Multiplayer_Agro_v1.0.1_63cecea4.zip",
+      "bundle_sha256": "63cecea4d237923f153f016a335257974f1f64488f4e5a3b8f18a65e21129e08"
+    },
+    {
+      "name": "Multiplayer Potion View",
+      "version": "0.3.3",
+      "source": null,
+      "hash": "e29975e163439d6f5ce9aa62cc066351805590e3874d0040ad2f51105fd8f8d1",
+      "files": [
+        "STS2-MultiPlayerPotionView-168-0-3-3-1779037289\\mod_manifest.json",
+        "STS2-MultiPlayerPotionView-168-0-3-3-1779037289\\STS2-MultiPlayerPotionView.dll"
+      ],
+      "folder_name": "STS2-MultiPlayerPotionView-168-0-3-3-1779037289",
+      "mod_id": "STS2-MultiPlayerPotionView",
+      "enabled": true,
+      "bundle_url": "https://github.com/hinabread/sts2mm-profiles/releases/download/bundles/Multiplayer_Potion_View_v0.3.3_296bf0f1.zip",
+      "bundle_sha256": "296bf0f1489b2ca7202e68e82dbe6206149302dec74d5e41f5c348203c9e0345"
+    },
+    {
+      "name": "MzmChar",
+      "version": "",
+      "source": null,
+      "hash": "68cd81bbd62c2ddd75ad08eb484b49eb844ab5513fcb7f57debe0b84acde294a",
+      "files": [
+        "MzmChar - beta-915-0-2-1-1780477983\\MzmChar\\MzmChar.dll",
+        "MzmChar - beta-915-0-2-1-1780477983\\MzmChar\\MzmChar.json",
+        "MzmChar - beta-915-0-2-1-1780477983\\MzmChar\\MzmChar.pck",
+        "MzmChar - beta-915-0-2-1-1780477983\\MzmChar\\MzmChar.pdb"
+      ],
+      "folder_name": "MzmChar",
+      "mod_id": "MzmChar",
+      "enabled": true,
+      "bundle_url": "https://github.com/hinabread/sts2mm-profiles/releases/download/bundles/MzmChar_v_2808dce8.zip",
+      "bundle_sha256": "2808dce8a84486d3bf5b2cc2bb800b4f9335a92a527d644657da0f4ec09e2e87"
+    },
+    {
+      "name": "Relic Upgrades",
+      "version": "1.0.2",
+      "source": null,
+      "hash": "ddc88fa922b1e4a10a3f1e2f8868bad90f740b8baa5e0573e1547fadcf819e14",
+      "files": [
+        "RelicUpgrades - Beta Branch only (v0.107)-1053-1-0-2-1780757636\\RelicUpgrades.dll",
+        "RelicUpgrades - Beta Branch only (v0.107)-1053-1-0-2-1780757636\\RelicUpgrades.json",
+        "RelicUpgrades - Beta Branch only (v0.107)-1053-1-0-2-1780757636\\RelicUpgrades.pck"
+      ],
+      "folder_name": "RelicUpgrades - Beta Branch only (v0.107)-1053-1-0-2-1780757636",
+      "mod_id": "RelicUpgrades",
+      "enabled": true,
+      "bundle_url": "https://github.com/hinabread/sts2mm-profiles/releases/download/bundles/Relic_Upgrades_v1.0.2_013c4084.zip",
+      "bundle_sha256": "013c40845cefa6aec6daeb5267f0cd11de88b99e043e28e80ab53311a5b9a66b"
+    },
+    {
+      "name": "RitsuLib",
+      "version": "0.4.18",
+      "source": null,
+      "hash": "449e9e83ef2af776cc1a479e8077a219d8889acf00dd06dfdd720fdbf9c75915",
+      "files": [
+        "STS2 RitsuLib-137-0-4-18-1781123682\\compat-target.txt",
+        "STS2 RitsuLib-137-0-4-18-1781123682\\mod_manifest.json",
+        "STS2 RitsuLib-137-0-4-18-1781123682\\STS2-RitsuLib.dll",
+        "STS2 RitsuLib-137-0-4-18-1781123682\\STS2-RitsuLib.pdb",
+        "STS2 RitsuLib-137-0-4-18-1781123682\\STS2-RitsuLib.xml",
+        "STS2 RitsuLib-137-0-4-18-1781123682\\viewer\\assets\\index.css",
+        "STS2 RitsuLib-137-0-4-18-1781123682\\viewer\\assets\\index.js",
+        "STS2 RitsuLib-137-0-4-18-1781123682\\viewer\\index.html"
+      ],
+      "folder_name": "STS2 RitsuLib-137-0-4-18-1781123682",
+      "mod_id": "STS2-RitsuLib",
+      "enabled": true,
+      "bundle_url": "https://github.com/hinabread/sts2mm-profiles/releases/download/bundles/RitsuLib_v0.4.18_cd7370c4.zip",
+      "bundle_sha256": "cd7370c4dc68f983a341af3ea7b3dd488a0d4858c195f354da34fc646da7e04f"
+    },
+    {
+      "name": "The Index Nursefather Yi Sang",
+      "version": "v1.1.1",
+      "source": null,
+      "hash": "d17dcef05a894061943695b51a086ac55c73e2106a1aa4ae71cd0bf20cbf54a7",
+      "files": [
+        "RienSang v1.1.1 (Beta v0.106)-625-1-1-1-1779461804\\RienSang\\RienSang.dll",
+        "RienSang v1.1.1 (Beta v0.106)-625-1-1-1-1779461804\\RienSang\\RienSang.json",
+        "RienSang v1.1.1 (Beta v0.106)-625-1-1-1-1779461804\\RienSang\\RienSang.pck"
+      ],
+      "folder_name": "RienSang",
+      "mod_id": "RienSang",
+      "enabled": true,
+      "bundle_url": "https://github.com/hinabread/sts2mm-profiles/releases/download/bundles/The_Index_Nursefather_Yi_Sang_v1.1.1_b3689e78.zip",
+      "bundle_sha256": "b3689e7814fc3f7eeeed51ecce14dee2000c792be3a276a98238b78490d9023a"
+    },
+    {
+      "name": "皮皮配置: ModConfig",
+      "version": "0.2.3",
+      "source": null,
+      "hash": "8447e852546eb29bd058d9c49c1def0ef09f312d3e7073c7c7cb1586a5edbf8f",
+      "files": [
+        "ModConfig\\ModConfig\\ModConfig.dll",
+        "ModConfig\\ModConfig\\ModConfig.json",
+        "ModConfig\\ModConfig\\ModConfig.pck"
+      ],
+      "folder_name": "ModConfig",
+      "mod_id": "ModConfig",
+      "enabled": true,
+      "bundle_url": "https://github.com/hinabread/sts2mm-profiles/releases/download/bundles/__ModConfig_v0.2.3_a4709946.zip",
+      "bundle_sha256": "a470994641080574fa0616ecb6b073e4ec7b1d13f9f6e429c34b65640c4d8c00"
+    },
+    {
+      "name": "给我看看你的日志！",
+      "version": "v1.3.0",
+      "source": null,
+      "hash": "f1a1ccfebac2b942b807cd492d5f48b02f5714e9708790fe4dcdfa2b693c3289",
+      "files": [
+        "ShowMeLog_v1.3.0-1067-1-3-0-1780397197\\ShowMeLog.dll",
+        "ShowMeLog_v1.3.0-1067-1-3-0-1780397197\\ShowMeLog.json"
+      ],
+      "folder_name": "ShowMeLog_v1.3.0-1067-1-3-0-1780397197",
+      "mod_id": "ShowMeLog",
+      "enabled": true,
+      "bundle_url": "https://github.com/hinabread/sts2mm-profiles/releases/download/bundles/_v1.3.0_ce819c10.zip",
+      "bundle_sha256": "ce819c1001e997438ef8c09764b53ea7f086f182edaca49d688194332f42cae8"
+    },
+    {
+      "name": "鸣潮先古",
+      "version": "0.45.1",
+      "source": null,
+      "hash": "5ec1bfda5bccc1b4a7da12baa9b05daa16cf26f906a73a84d5c61971f33f64c5",
+      "files": [
+        "Wuwancients\\wuwancients\\wuwancients.dll",
+        "Wuwancients\\wuwancients\\wuwancients.json",
+        "Wuwancients\\wuwancients\\wuwancients.pck"
+      ],
+      "folder_name": "wuwancients",
+      "mod_id": "wuwancients",
+      "enabled": true,
+      "bundle_url": "https://github.com/hinabread/sts2mm-profiles/releases/download/bundles/_v0.45.1_d81a7538.zip",
+      "bundle_sha256": "d81a7538674b4067ba5ea45b24306ad10763e59b962c2e41a0f10108a84e6c24"
+    }
+  ],
+  "created_at": "2026-06-11T13:15:10.162830900Z",
+  "updated_at": "2026-06-11T13:15:10.251278100Z",
+  "public": false
+}
